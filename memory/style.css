@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ff4d4d 0%, #ffe066 50%, #4dff4d 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+h1 {
+  margin-top: 30px;
+  color: #ff4d4d;
+  text-shadow: 1px 1px 2px #fff;
+}
+#timer {
+  font-size: 1.3em;
+  color: #4dff4d;
+  background: #fff;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin: 40px auto;
+}
+.card {
+  width: 80px;
+  height: 80px;
+  background: #fff;
+  border-radius: 10px;
+  font-size: 2.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(255,77,77,0.15);
+  user-select: none;
+  transition: background 0.2s, color 0.2s;
+  border: 2px solid #ffe066;
+}
+.card.flipped {
+  background: #ffe066;
+  color: #ff4d4d;
+  border-color: #4dff4d;
+  cursor: default;
+}
+.card.matched {
+  background: #4dff4d;
+  color: #fff;
+  border-color: #ff4d4d;
+  cursor: default;
+}
+.card:not(.flipped):not(.matched) {
+  color: transparent;
+}
